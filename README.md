@@ -2,7 +2,7 @@
 
 Software Engineer at **Equinix**. I build distributed backend systems — async pipelines, event-driven architectures, and production-grade SaaS. Based in Jaipur, India.
 
-Live project: [buildwithkulshresth.com/app](https://buildwithkulshresth.com/app) — **Lumen**, a multi-tenant marketing OS with 4-stage async pipeline, Redis time-wheel handling 1M+ concurrent tasks, provider-agnostic LLM layer, and row-level security PostgreSQL on Kubernetes.
+Live project: [buildwithkulshresth.com/app](https://buildwithkulshresth.com/apps) — **Lumen**, a multi-tenant marketing OS with 4-stage async pipeline, Redis time-wheel handling 1M+ concurrent tasks, provider-agnostic LLM layer, and row-level security PostgreSQL on Kubernetes.
 
 ---
 
