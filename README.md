@@ -1,5 +1,5 @@
 <div align="center">
-![](https://komarev.com/ghpvc/?username=KulshresthJangid)
+<img src="https://komarev.com/ghpvc/?username=KulshresthJangid&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
 
 # Kulshresth Jangid
 ### Backend Engineer · Distributed Systems · 4+ Years Shipping Production SaaS
