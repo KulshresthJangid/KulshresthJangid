@@ -25,6 +25,35 @@ I build backend systems that stay up under load and stay legible under incident 
 
 <br/>
 
+## Fair warning: my portfolio has seven faces
+
+Reload [buildwithkulshresth.com](https://buildwithkulshresth.com/?utm_source=github&utm_medium=profile) and you get a different design. It picks one of seven at random on every load, and never shows you the same one twice in a row. Pin your favourite with `?v=1` to `?v=7`:
+
+| # | Design | Vibe |
+|:---:|---|---|
+| 1 | [AXON](https://buildwithkulshresth.com/?v=1&utm_source=github&utm_medium=profile) | Engineering logbook |
+| 2 | [Metrics](https://buildwithkulshresth.com/?v=2&utm_source=github&utm_medium=profile) | Reliability, measured |
+| 3 | [Profile](https://buildwithkulshresth.com/?v=3&utm_source=github&utm_medium=profile) | Bento profile |
+| 4 | [Atelier](https://buildwithkulshresth.com/?v=4&utm_source=github&utm_medium=profile) | Bold typographic |
+| 5 | [Tunnel](https://buildwithkulshresth.com/?v=5&utm_source=github&utm_medium=profile) | Project gallery |
+| 6 | [Dots](https://buildwithkulshresth.com/?v=6&utm_source=github&utm_medium=profile) | Dot-matrix hands made of running code |
+| 7 | [Folds](https://buildwithkulshresth.com/?v=7&utm_source=github&utm_medium=profile) | Paper-craft slider |
+
+Search engines always see design 1, so Google gets one stable page while humans get the lucky dip.
+
+<br/>
+
+## The side quests
+
+When I am not shipping at work, I run a home lab and use it as a playground:
+
+- **Kaizex and Vault SSO**, the multi-tenant marketing platform and the sign-in system I build on the side.
+- **A home server** that hosts my own CI, a local LLM, a voice-cloning tool and this blog, all behind one nginx.
+- **[Notes on the blog](https://blog.buildwithkulshresth.com/?utm_source=github&utm_medium=profile)**, where I explain the week's security bugs and outages in plain language, with the fix steps, the same day.
+- **A repo called `tic-tac-toe`** that has never contained a game of tic-tac-toe.
+
+<br/>
+
 ## By the numbers
 
 | | | | |
